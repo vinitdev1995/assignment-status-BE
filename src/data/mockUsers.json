@@ -1,0 +1,29 @@
+{
+  "1": {
+    "id": "1",
+    "name": "John Doe",
+    "email": "john@example.com"
+  },
+  "2": {
+    "id": "2",
+    "name": "Jane Smith",
+    "email": "jane@example.com"
+  },
+  "3": {
+    "id": "3",
+    "name": "Alice Johnson",
+    "email": "alice@example.com"
+  },
+  "866b9388-2a84-407a-80f5-67ffa25c63c3": {
+    "id": "866b9388-2a84-407a-80f5-67ffa25c63c3",
+    "name": "Alfa",
+    "email": "alfa@example.com",
+    "createdAt": "2025-11-20T12:14:58.114Z"
+  },
+  "e969a043-c891-429b-8e57-0564e0f804de": {
+    "id": "e969a043-c891-429b-8e57-0564e0f804de",
+    "name": "Alfa nom",
+    "email": "alfanom@example.com",
+    "createdAt": "2025-11-20T12:33:30.965Z"
+  }
+}

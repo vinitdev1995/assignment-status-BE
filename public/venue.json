@@ -1,0 +1,136 @@
+{
+  "venueId": "arena-01",
+  "name": "Metropolis Arena",
+  "map": {
+    "width": 1024,
+    "height": 768
+  },
+  "sections": [
+    {
+      "id": "A",
+      "label": "Lower Bowl A",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            { "id": "A-1-01", "col": 1, "x": 50, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-02", "col": 2, "x": 80, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-03", "col": 3, "x": 110, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-04", "col": 4, "x": 140, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-05", "col": 5, "x": 170, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-06", "col": 6, "x": 200, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-07", "col": 7, "x": 230, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-08", "col": 8, "x": 260, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-09", "col": 9, "x": 290, "y": 40, "priceTier": 1, "status": "available" },
+            { "id": "A-1-10", "col": 10, "x": 320, "y": 40, "priceTier": 1, "status": "available" }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            { "id": "A-2-01", "col": 1, "x": 50, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-02", "col": 2, "x": 80, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-03", "col": 3, "x": 110, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-04", "col": 4, "x": 140, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-05", "col": 5, "x": 170, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-06", "col": 6, "x": 200, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-07", "col": 7, "x": 230, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-08", "col": 8, "x": 260, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-09", "col": 9, "x": 290, "y": 70, "priceTier": 1, "status": "available" },
+            { "id": "A-2-10", "col": 10, "x": 320, "y": 70, "priceTier": 1, "status": "available" }
+          ]
+        },
+        {
+          "index": 3,
+          "seats": [
+            { "id": "A-3-01", "col": 1, "x": 50, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-02", "col": 2, "x": 80, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-03", "col": 3, "x": 110, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-04", "col": 4, "x": 140, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-05", "col": 5, "x": 170, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-06", "col": 6, "x": 200, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-07", "col": 7, "x": 230, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-08", "col": 8, "x": 260, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-09", "col": 9, "x": 290, "y": 100, "priceTier": 2, "status": "available" },
+            { "id": "A-3-10", "col": 10, "x": 320, "y": 100, "priceTier": 2, "status": "available" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Upper Bowl B",
+      "transform": {
+        "x": 400,
+        "y": 0,
+        "scale": 0.8
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            { "id": "B-1-01", "col": 1, "x": 450, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-02", "col": 2, "x": 480, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-03", "col": 3, "x": 510, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-04", "col": 4, "x": 540, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-05", "col": 5, "x": 570, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-06", "col": 6, "x": 600, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-07", "col": 7, "x": 630, "y": 200, "priceTier": 3, "status": "available" },
+            { "id": "B-1-08", "col": 8, "x": 660, "y": 200, "priceTier": 3, "status": "available" }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            { "id": "B-2-01", "col": 1, "x": 450, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-02", "col": 2, "x": 480, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-03", "col": 3, "x": 510, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-04", "col": 4, "x": 540, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-05", "col": 5, "x": 570, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-06", "col": 6, "x": 600, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-07", "col": 7, "x": 630, "y": 230, "priceTier": 3, "status": "available" },
+            { "id": "B-2-08", "col": 8, "x": 660, "y": 230, "priceTier": 3, "status": "available" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VIP",
+      "label": "VIP Section",
+      "transform": {
+        "x": 400,
+        "y": 300,
+        "scale": 1.2
+      },
+      "rows": [
+        {
+          "index": 1,
+          "seats": [
+            { "id": "VIP-1-01", "col": 1, "x": 450, "y": 350, "priceTier": 4, "status": "available" },
+            { "id": "VIP-1-02", "col": 2, "x": 490, "y": 350, "priceTier": 4, "status": "available" },
+            { "id": "VIP-1-03", "col": 3, "x": 530, "y": 350, "priceTier": 4, "status": "available" },
+            { "id": "VIP-1-04", "col": 4, "x": 570, "y": 350, "priceTier": 4, "status": "available" },
+            { "id": "VIP-1-05", "col": 5, "x": 610, "y": 350, "priceTier": 4, "status": "available" },
+            { "id": "VIP-1-06", "col": 6, "x": 650, "y": 350, "priceTier": 4, "status": "available" }
+          ]
+        },
+        {
+          "index": 2,
+          "seats": [
+            { "id": "VIP-2-01", "col": 1, "x": 450, "y": 390, "priceTier": 4, "status": "available" },
+            { "id": "VIP-2-02", "col": 2, "x": 490, "y": 390, "priceTier": 4, "status": "available" },
+            { "id": "VIP-2-03", "col": 3, "x": 530, "y": 390, "priceTier": 4, "status": "available" },
+            { "id": "VIP-2-04", "col": 4, "x": 570, "y": 390, "priceTier": 4, "status": "available" },
+            { "id": "VIP-2-05", "col": 5, "x": 610, "y": 390, "priceTier": 4, "status": "available" },
+            { "id": "VIP-2-06", "col": 6, "x": 650, "y": 390, "priceTier": 4, "status": "available" }
+          ]
+        }
+      ]
+    }
+  ]
+}
